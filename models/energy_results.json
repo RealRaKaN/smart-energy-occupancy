@@ -1,0 +1,288 @@
+{
+  "assumptions": {
+    "ac_kw": 1.5,
+    "light_kw": 0.2,
+    "price_room": 0.25,
+    "price_building": 0.35,
+    "co2_kg_per_kwh": 0.57,
+    "off_delay_min": 10,
+    "warning_min": 1.0,
+    "hold_quiet_min": 15,
+    "open_hours_year": 2600
+  },
+  "replay_all_days": {
+    "Fixed schedule": {
+      "hours_on": 43.409,
+      "energy_kWh": 73.796,
+      "cost_SAR": 18.449,
+      "CO2_kg": 42.063,
+      "wasted_hours": 26.978,
+      "discomfort_min": 0.0,
+      "saving_vs_schedule_%": 0.0
+    },
+    "Motion rule": {
+      "hours_on": 19.654,
+      "energy_kWh": 33.413,
+      "cost_SAR": 8.353,
+      "CO2_kg": 19.045,
+      "wasted_hours": 3.274,
+      "discomfort_min": 3.067,
+      "saving_vs_schedule_%": 54.723
+    },
+    "Random Forest (final)": {
+      "hours_on": 20.131,
+      "energy_kWh": 34.223,
+      "cost_SAR": 8.556,
+      "CO2_kg": 19.507,
+      "wasted_hours": 3.7,
+      "discomfort_min": 0.0,
+      "saving_vs_schedule_%": 53.624
+    },
+    "KNN": {
+      "hours_on": 19.646,
+      "energy_kWh": 33.398,
+      "cost_SAR": 8.349,
+      "CO2_kg": 19.037,
+      "wasted_hours": 3.215,
+      "discomfort_min": 0.0,
+      "saving_vs_schedule_%": 54.743
+    },
+    "Perfect knowledge": {
+      "hours_on": 16.431,
+      "energy_kWh": 27.933,
+      "cost_SAR": 6.983,
+      "CO2_kg": 15.922,
+      "wasted_hours": 0.0,
+      "discomfort_min": 0.0,
+      "saving_vs_schedule_%": 62.148
+    }
+  },
+  "replay_occupied_days": {
+    "Fixed schedule": {
+      "hours_on": 26.212,
+      "energy_kWh": 44.56,
+      "cost_SAR": 11.14,
+      "CO2_kg": 25.399,
+      "wasted_hours": 9.781,
+      "discomfort_min": 0.0,
+      "saving_vs_schedule_%": 0.0
+    },
+    "Motion rule": {
+      "hours_on": 18.319,
+      "energy_kWh": 31.142,
+      "cost_SAR": 7.786,
+      "CO2_kg": 17.751,
+      "wasted_hours": 1.939,
+      "discomfort_min": 3.067,
+      "saving_vs_schedule_%": 30.112
+    },
+    "Random Forest (final)": {
+      "hours_on": 18.353,
+      "energy_kWh": 31.2,
+      "cost_SAR": 7.8,
+      "CO2_kg": 17.784,
+      "wasted_hours": 1.922,
+      "discomfort_min": 0.0,
+      "saving_vs_schedule_%": 29.982
+    },
+    "KNN": {
+      "hours_on": 18.31,
+      "energy_kWh": 31.127,
+      "cost_SAR": 7.782,
+      "CO2_kg": 17.743,
+      "wasted_hours": 1.879,
+      "discomfort_min": 0.0,
+      "saving_vs_schedule_%": 30.145
+    },
+    "Perfect knowledge": {
+      "hours_on": 16.431,
+      "energy_kWh": 27.933,
+      "cost_SAR": 6.983,
+      "CO2_kg": 15.922,
+      "wasted_hours": 0.0,
+      "discomfort_min": 0.0,
+      "saving_vs_schedule_%": 37.314
+    }
+  },
+  "controller_overhead": 0.2252,
+  "sensor_failure": [
+    {
+      "scenario": "normal",
+      "strategy": "Random Forest (final)",
+      "hours_on": 2.799,
+      "energy_kWh": 4.758,
+      "cost_SAR": 1.189,
+      "CO2_kg": 2.712,
+      "wasted_hours": 0.272,
+      "discomfort_min": 0.0
+    },
+    {
+      "scenario": "normal",
+      "strategy": "Motion rule",
+      "hours_on": 2.799,
+      "energy_kWh": 4.758,
+      "cost_SAR": 1.189,
+      "CO2_kg": 2.712,
+      "wasted_hours": 0.272,
+      "discomfort_min": 0.0
+    },
+    {
+      "scenario": "no Light",
+      "strategy": "Random Forest (final)",
+      "hours_on": 2.799,
+      "energy_kWh": 4.758,
+      "cost_SAR": 1.189,
+      "CO2_kg": 2.712,
+      "wasted_hours": 0.272,
+      "discomfort_min": 0.0
+    },
+    {
+      "scenario": "no Light",
+      "strategy": "Motion rule",
+      "hours_on": 2.799,
+      "energy_kWh": 4.758,
+      "cost_SAR": 1.189,
+      "CO2_kg": 2.712,
+      "wasted_hours": 0.272,
+      "discomfort_min": 0.0
+    },
+    {
+      "scenario": "no Sound",
+      "strategy": "Random Forest (final)",
+      "hours_on": 2.799,
+      "energy_kWh": 4.758,
+      "cost_SAR": 1.189,
+      "CO2_kg": 2.712,
+      "wasted_hours": 0.272,
+      "discomfort_min": 0.0
+    },
+    {
+      "scenario": "no Sound",
+      "strategy": "Motion rule",
+      "hours_on": 2.799,
+      "energy_kWh": 4.758,
+      "cost_SAR": 1.189,
+      "CO2_kg": 2.712,
+      "wasted_hours": 0.272,
+      "discomfort_min": 0.0
+    },
+    {
+      "scenario": "no Motion",
+      "strategy": "Random Forest (final)",
+      "hours_on": 2.799,
+      "energy_kWh": 4.758,
+      "cost_SAR": 1.189,
+      "CO2_kg": 2.712,
+      "wasted_hours": 0.272,
+      "discomfort_min": 0.0
+    },
+    {
+      "scenario": "no Motion",
+      "strategy": "Motion rule",
+      "hours_on": 0.0,
+      "energy_kWh": 0.0,
+      "cost_SAR": 0.0,
+      "CO2_kg": 0.0,
+      "wasted_hours": 0.0,
+      "discomfort_min": 151.6
+    },
+    {
+      "scenario": "no Motion + dark",
+      "strategy": "Random Forest (final)",
+      "hours_on": 2.799,
+      "energy_kWh": 4.758,
+      "cost_SAR": 1.189,
+      "CO2_kg": 2.712,
+      "wasted_hours": 0.272,
+      "discomfort_min": 0.0
+    },
+    {
+      "scenario": "no Motion + dark",
+      "strategy": "Motion rule",
+      "hours_on": 0.0,
+      "energy_kWh": 0.0,
+      "cost_SAR": 0.0,
+      "CO2_kg": 0.0,
+      "wasted_hours": 0.0,
+      "discomfort_min": 151.6
+    },
+    {
+      "scenario": "no Sound + no Motion",
+      "strategy": "Random Forest (final)",
+      "hours_on": 2.535,
+      "energy_kWh": 4.309,
+      "cost_SAR": 1.077,
+      "CO2_kg": 2.456,
+      "wasted_hours": 0.255,
+      "discomfort_min": 14.817
+    },
+    {
+      "scenario": "no Sound + no Motion",
+      "strategy": "Motion rule",
+      "hours_on": 0.0,
+      "energy_kWh": 0.0,
+      "cost_SAR": 0.0,
+      "CO2_kg": 0.0,
+      "wasted_hours": 0.0,
+      "discomfort_min": 151.6
+    }
+  ],
+  "manual_override": {
+    "Random Forest, no override": {
+      "hours_on": 2.535,
+      "energy_kWh": 4.309,
+      "cost_SAR": 1.077,
+      "CO2_kg": 2.456,
+      "wasted_hours": 0.255,
+      "discomfort_min": 14.817
+    },
+    "Random Forest + manual override": {
+      "hours_on": 2.739,
+      "energy_kWh": 4.657,
+      "cost_SAR": 1.164,
+      "CO2_kg": 2.654,
+      "wasted_hours": 0.34,
+      "discomfort_min": 7.65
+    }
+  },
+  "yearly_one_room": {
+    "30%": {
+      "kWh saved / year": 2795.4,
+      "saving %": 63.2,
+      "SAR saved / year": 698.8,
+      "CO2 saved (t) / year": 1.6
+    },
+    "50%": {
+      "kWh saved / year": 1712.3,
+      "saving %": 38.7,
+      "SAR saved / year": 428.1,
+      "CO2 saved (t) / year": 1.0
+    },
+    "70%": {
+      "kWh saved / year": 629.2,
+      "saving %": 14.2,
+      "SAR saved / year": 157.3,
+      "CO2 saved (t) / year": 0.4
+    }
+  },
+  "yearly_building_100_rooms": {
+    "30%": {
+      "kWh saved / year": 279539.0,
+      "saving %": 63.0,
+      "SAR saved / year": 97838.0,
+      "CO2 saved (t) / year": 159.0
+    },
+    "50%": {
+      "kWh saved / year": 171231.0,
+      "saving %": 39.0,
+      "SAR saved / year": 59931.0,
+      "CO2 saved (t) / year": 98.0
+    },
+    "70%": {
+      "kWh saved / year": 62923.0,
+      "saving %": 14.0,
+      "SAR saved / year": 22023.0,
+      "CO2 saved (t) / year": 36.0
+    }
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "selected_model": "Random Forest",
+  "params": {
+    "Random Forest": {
+      "max_depth": 5,
+      "min_samples_leaf": 1
+    },
+    "SVM": {
+      "C": 0.1,
+      "gamma": "scale"
+    },
+    "KNN": {
+      "n_neighbors": 51,
+      "weights": "distance"
+    }
+  },
+  "robust_validation_f1": {
+    "Random Forest": 0.9210962347350043,
+    "SVM": 0.9393142395793338,
+    "KNN": 0.9446084712701798
+  },
+  "stress_test_f1": {
+    "Rule: motion in last 5 min": {
+      "normal": 0.9816,
+      "dark": 0.9816,
+      "no Temperature": 0.9816,
+      "no Light": 0.9816,
+      "no Sound": 0.9816,
+      "no CO2": 0.9816,
+      "no Motion": 0.0,
+      "no Motion + dark": 0.0,
+      "no Sound + dark": 0.9816,
+      "no Sound + no CO2": 0.9816,
+      "no Sound + no Motion": 0.0,
+      "worst case": 0.0
+    },
+    "Rule: light > 105 lux": {
+      "normal": 0.5446,
+      "dark": 0.0,
+      "no Temperature": 0.5446,
+      "no Light": 0.0,
+      "no Sound": 0.5446,
+      "no CO2": 0.5446,
+      "no Motion": 0.5446,
+      "no Motion + dark": 0.0,
+      "no Sound + dark": 0.0,
+      "no Sound + no CO2": 0.5446,
+      "no Sound + no Motion": 0.5446,
+      "worst case": 0.0
+    },
+    "Notebook 2: Random Forest": {
+      "normal": 0.9816,
+      "dark": 0.9816,
+      "no Temperature": 0.9816,
+      "no Light": 0.9816,
+      "no Sound": 0.9764,
+      "no CO2": 0.9833,
+      "no Motion": 0.9094,
+      "no Motion + dark": 0.874,
+      "no Sound + dark": 0.9625,
+      "no Sound + no CO2": 0.5446,
+      "no Sound + no Motion": 0.0,
+      "worst case": 0.0
+    },
+    "Notebook 2: SVM": {
+      "normal": 0.9816,
+      "dark": 0.9816,
+      "no Temperature": 0.9816,
+      "no Light": 0.9816,
+      "no Sound": 0.9816,
+      "no CO2": 0.9816,
+      "no Motion": 0.6406,
+      "no Motion + dark": 0.2335,
+      "no Sound + dark": 0.9816,
+      "no Sound + no CO2": 0.9816,
+      "no Sound + no Motion": 0.3006,
+      "worst case": 0.2335
+    },
+    "Notebook 2: KNN": {
+      "normal": 0.9816,
+      "dark": 0.9748,
+      "no Temperature": 0.9833,
+      "no Light": 0.9748,
+      "no Sound": 0.9782,
+      "no CO2": 0.9782,
+      "no Motion": 0.6019,
+      "no Motion + dark": 0.1505,
+      "no Sound + dark": 0.9696,
+      "no Sound + no CO2": 0.9608,
+      "no Sound + no Motion": 0.4403,
+      "worst case": 0.1505
+    },
+    "Fusion: Random Forest": {
+      "normal": 0.9816,
+      "dark": 0.9816,
+      "no Temperature": 0.9816,
+      "no Light": 0.9816,
+      "no Sound": 0.9816,
+      "no CO2": 0.9833,
+      "no Motion": 0.9799,
+      "no Motion + dark": 0.9782,
+      "no Sound + dark": 0.9816,
+      "no Sound + no CO2": 0.9782,
+      "no Sound + no Motion": 0.8938,
+      "worst case": 0.8938
+    },
+    "Fusion: SVM": {
+      "normal": 0.9816,
+      "dark": 0.9816,
+      "no Temperature": 0.9816,
+      "no Light": 0.9816,
+      "no Sound": 0.9816,
+      "no CO2": 0.98,
+      "no Motion": 0.9611,
+      "no Motion + dark": 0.9681,
+      "no Sound + dark": 0.9816,
+      "no Sound + no CO2": 0.9713,
+      "no Sound + no Motion": 0.8803,
+      "worst case": 0.8803
+    },
+    "Fusion: KNN": {
+      "normal": 0.9816,
+      "dark": 0.9816,
+      "no Temperature": 0.9687,
+      "no Light": 0.9816,
+      "no Sound": 0.9782,
+      "no CO2": 0.9749,
+      "no Motion": 0.9444,
+      "no Motion + dark": 0.9162,
+      "no Sound + dark": 0.9816,
+      "no Sound + no CO2": 0.9661,
+      "no Sound + no Motion": 0.7273,
+      "worst case": 0.7273
+    }
+  },
+  "lodo_pooled": {
+    "Random Forest": {
+      "F1": 0.9638,
+      "recall": 1.0,
+      "precision": 0.93,
+      "missed_occupied": 0.0,
+      "false_occupied": 143.0
+    },
+    "SVM": {
+      "F1": 0.9496,
+      "recall": 1.0,
+      "precision": 0.9039,
+      "missed_occupied": 0.0,
+      "false_occupied": 202.0
+    },
+    "KNN": {
+      "F1": 0.9691,
+      "recall": 0.9974,
+      "precision": 0.9423,
+      "missed_occupied": 5.0,
+      "false_occupied": 116.0
+    },
+    "Rule: motion in last 5 min": {
+      "F1": 0.958,
+      "recall": 0.9847,
+      "precision": 0.9327,
+      "missed_occupied": 29.0,
+      "false_occupied": 135.0
+    }
+  },
+  "highest_robust_validation": "KNN"
+}
